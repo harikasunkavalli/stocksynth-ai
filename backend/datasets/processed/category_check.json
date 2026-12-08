@@ -1,0 +1,370 @@
+{
+  "labels": "Random products labelled by an AI assistant from the description alone, before rules were run on them. Not an independent human annotation.",
+  "headline": "holdout",
+  "holdout": {
+    "products": 100,
+    "new_rules": {
+      "accuracy_all": 0.71,
+      "coverage": 0.74,
+      "accuracy_when_assigned": 0.9054054054054054,
+      "wrong_category_share": 0.07
+    },
+    "old_rules": {
+      "accuracy_all": 0.69,
+      "coverage": 0.86,
+      "accuracy_when_assigned": 0.7558139534883721,
+      "wrong_category_share": 0.21
+    },
+    "mistakes": [
+      {
+        "description": "SHAKER THROW  QUILTED",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "RED POPPY ARTIFICIAL FLOWER",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "POTTING SHED SOW 'N' GROW SET",
+        "label": "Garden & Outdoor",
+        "new": "Unknown"
+      },
+      {
+        "description": "ACRYLIC BEAD CHAIN, BLUE",
+        "label": "Jewellery & Accessories",
+        "new": "Unknown"
+      },
+      {
+        "description": "IVORY STRING CURTAIN WITH POLE",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "HANGING WOOD AND FELT BUTTERFLY",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "HANGING SPRING FLOWER EGG LARGE",
+        "label": "Festive & Seasonal",
+        "new": "Unknown"
+      },
+      {
+        "description": "PEARLISED IVORY HEART SMALL",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "LARGE WHITE HEART OF WICKER",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "MAXWELL 2 TONE BLUE 60 PAGE PHOTO A",
+        "label": "Stationery & Gift Wrap",
+        "new": "Unknown"
+      },
+      {
+        "description": "PAINTED LIGHTBULB RAINBOW DESIGN",
+        "label": "Lighting & Candles",
+        "new": "Unknown"
+      },
+      {
+        "description": "SILVER PLATE CANDLE BOWL LARGE",
+        "label": "Lighting & Candles",
+        "new": "Kitchen & Dining"
+      },
+      {
+        "description": "Electronic Talking Breath-A-Loser",
+        "label": "Toys & Games",
+        "new": "Unknown"
+      },
+      {
+        "description": "PAPER CHAIN KIT LONDON",
+        "label": "Toys & Games",
+        "new": "Unknown"
+      },
+      {
+        "description": "SMALL SPOTTY CHOCOLATE GIFT BAG",
+        "label": "Stationery & Gift Wrap",
+        "new": "Bags & Travel"
+      },
+      {
+        "description": "BATHROOM SCALES, TROPICAL BEACH",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "CHRISTMAS TREE HEART DECORATION",
+        "label": "Festive & Seasonal",
+        "new": "Unknown"
+      },
+      {
+        "description": "APPLE BATH SPONGE",
+        "label": "Unknown",
+        "new": "Home Decor"
+      },
+      {
+        "description": "SET 4 PICNIC CUTLERY CHERRY",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "LIGHT DECORATION BATTERY OPERATED",
+        "label": "Lighting & Candles",
+        "new": "Home Decor"
+      },
+      {
+        "description": "BUBBLE GUM SCARF KNITTING KIT",
+        "label": "Toys & Games",
+        "new": "Jewellery & Accessories"
+      },
+      {
+        "description": "VINTAGE GLASS COFFEE CADDY",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "PINK/FLOWER RABBIT EGG WARMER",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "PURPLE/TURQ FLOWERS HANDBAG",
+        "label": "Bags & Travel",
+        "new": "Unknown"
+      },
+      {
+        "description": "ETCHED GLASS BIRD TREE DECORATION",
+        "label": "Festive & Seasonal",
+        "new": "Home Decor"
+      },
+      {
+        "description": "BLUE SAVANNAH PICNIC HAMPER FOR 2",
+        "label": "Kitchen & Dining",
+        "new": "Garden & Outdoor"
+      },
+      {
+        "description": "BLUE DRAGONFLY HELICOPTER",
+        "label": "Toys & Games",
+        "new": "Unknown"
+      },
+      {
+        "description": "WHITE HYDRANGEA ART FLOWER",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "IVORY WICKER HEART MEDIUM",
+        "label": "Home Decor",
+        "new": "Unknown"
+      }
+    ],
+    "note": "100 products drawn and labelled after the rules were final. The fair estimate."
+  },
+  "development": {
+    "products": 150,
+    "new_rules": {
+      "accuracy_all": 0.7533333333333333,
+      "coverage": 0.8133333333333334,
+      "accuracy_when_assigned": 0.8934426229508197,
+      "wrong_category_share": 0.08666666666666667
+    },
+    "old_rules": {
+      "accuracy_all": 0.7066666666666667,
+      "coverage": 0.8933333333333333,
+      "accuracy_when_assigned": 0.7761194029850746,
+      "wrong_category_share": 0.2
+    },
+    "mistakes": [
+      {
+        "description": "EIGHT PIECE DINOSAUR SET",
+        "label": "Toys & Games",
+        "new": "Unknown"
+      },
+      {
+        "description": "GLASS HONEYPOT WASP CATCHER",
+        "label": "Garden & Outdoor",
+        "new": "Unknown"
+      },
+      {
+        "description": "LUNCH BAG CARS BLUE",
+        "label": "Bags & Travel",
+        "new": "Unknown"
+      },
+      {
+        "description": "PINK EAU DE COLOGNE BOTTLE",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "BLUE VICTORIAN FABRIC OVAL BOX",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "GINGHAM HEART WREATH",
+        "label": "Home Decor",
+        "new": "Festive & Seasonal"
+      },
+      {
+        "description": "VINTAGE CREAM 3 BASKET CAKE STAND",
+        "label": "Kitchen & Dining",
+        "new": "Home Decor"
+      },
+      {
+        "description": "CROCHET DOG KEYRING",
+        "label": "Jewellery & Accessories",
+        "new": "Unknown"
+      },
+      {
+        "description": "RED RETROSPOT TISSUE BOX",
+        "label": "Home Decor",
+        "new": "Stationery & Gift Wrap"
+      },
+      {
+        "description": "SET 10 CARDS JINGLE BELLS 17217",
+        "label": "Festive & Seasonal",
+        "new": "Stationery & Gift Wrap"
+      },
+      {
+        "description": "GLASS APOTHECARY BOTTLE TONIC",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "PACK OF 12 SKULL TISSUES",
+        "label": "Unknown",
+        "new": "Stationery & Gift Wrap"
+      },
+      {
+        "description": "FRENCH ENAMEL POT W LID",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "BATH BUILDING BLOCK WORD",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "SET OF TEA COFFEE SUGAR TINS PANTRY",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "SET OF 2 ROUND TINS CAMEMBERT",
+        "label": "Kitchen & Dining",
+        "new": "Home Decor"
+      },
+      {
+        "description": "GLASS APOTHECARY BOTTLE PERFUME",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "PORCELAIN ROSE SMALL",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "SMALL FOLDING SCISSOR(POINTED EDGE)",
+        "label": "Stationery & Gift Wrap",
+        "new": "Unknown"
+      },
+      {
+        "description": "BLACK BOX MIRROR LANTERN",
+        "label": "Lighting & Candles",
+        "new": "Home Decor"
+      },
+      {
+        "description": "GREEN SQUARE COMPACT MIRROR",
+        "label": "Jewellery & Accessories",
+        "new": "Unknown"
+      },
+      {
+        "description": "PANTRY APPLE CORER",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "FIRE POLISHED GLASS NECKL GOLD",
+        "label": "Jewellery & Accessories",
+        "new": "Unknown"
+      },
+      {
+        "description": "RED PAPER PARASOL",
+        "label": "Unknown",
+        "new": "Garden & Outdoor"
+      },
+      {
+        "description": "SET OF 6 3D KIT CARDS FOR KIDS",
+        "label": "Toys & Games",
+        "new": "Stationery & Gift Wrap"
+      },
+      {
+        "description": "PINK HEARTS LIGHT CHAIN",
+        "label": "Lighting & Candles",
+        "new": "Unknown"
+      },
+      {
+        "description": "PACK OF 6 PANNETONE GIFT BOXES",
+        "label": "Stationery & Gift Wrap",
+        "new": "Home Decor"
+      },
+      {
+        "description": "HEART WOODEN CHRISTMAS DECORATION",
+        "label": "Festive & Seasonal",
+        "new": "Home Decor"
+      },
+      {
+        "description": "WOODEN ROUNDERS GARDEN SET",
+        "label": "Toys & Games",
+        "new": "Unknown"
+      },
+      {
+        "description": "SCANDINAVIAN PAISLEY PICNIC BAG",
+        "label": "Bags & Travel",
+        "new": "Unknown"
+      },
+      {
+        "description": "HEXAGONAL CRYSTAL PERFUME BOTTLE",
+        "label": "Home Decor",
+        "new": "Unknown"
+      },
+      {
+        "description": "URBAN CHIC CHOPSTICKS SET/5",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "PICNIC BOXES SET OF 3 RETROSPOT",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "SILVER PLATE CANDLE BOWL SMALL",
+        "label": "Lighting & Candles",
+        "new": "Kitchen & Dining"
+      },
+      {
+        "description": "FLOWER WINDMILL",
+        "label": "Garden & Outdoor",
+        "new": "Toys & Games"
+      },
+      {
+        "description": "BOX OF 6 ASSORTED COLOUR TEASPOONS",
+        "label": "Kitchen & Dining",
+        "new": "Unknown"
+      },
+      {
+        "description": "CERAMIC PIRATE CHEST MONEY BANK",
+        "label": "Toys & Games",
+        "new": "Unknown"
+      }
+    ],
+    "note": "150 products used to find rule mistakes, so new-rule scores here are optimistic."
+  }
+}

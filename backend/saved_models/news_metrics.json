@@ -1,0 +1,157 @@
+{
+  "trained_at": "2026-11-26T00:59:58",
+  "model": "TF-IDF (word + character) + logistic regression, combined with event words",
+  "term_weight": 3.0,
+  "val_log_loss_by_term_weight": {
+    "0.0": 1.385950326492225,
+    "0.5": 1.161774883719482,
+    "1.0": 0.9866406518272154,
+    "1.5": 0.8506283145272497,
+    "2.0": 0.7465897750762709,
+    "3.0": 0.6139895655111317
+  },
+  "test_accuracy_classifier_only": 0.65,
+  "test_accuracy_first_version": 0.625,
+  "rows": {
+    "total": 198,
+    "train": 118,
+    "val": 40,
+    "test": 40
+  },
+  "best_c": 30,
+  "val_log_loss_by_c": {
+    "0.3": 2.0406075139953517,
+    "1": 1.8317704182579753,
+    "3": 1.637887526992752,
+    "10": 1.484496011863016,
+    "30": 1.385950326492225
+  },
+  "val_accuracy": 0.8,
+  "test_accuracy": 0.875,
+  "test_accuracy_95ci": [
+    0.7388757932976187,
+    0.9454058022645873
+  ],
+  "test_macro_f1": 0.8640612473945808,
+  "majority_baseline": 0.1,
+  "mean_test_confidence": 0.7328327685281033,
+  "labels": [
+    "inflation",
+    "economy",
+    "weather",
+    "supply_chain",
+    "product_launch",
+    "festival",
+    "transport",
+    "consumer_trend",
+    "general_retail"
+  ],
+  "confusion": [
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "limitations": [
+    "Seed headlines were written for this project and labelled by an AI assistant; they are not real news.",
+    "Training and test headlines share one author, so this accuracy is optimistic for real articles.",
+    "The test set has only 40 headlines.",
+    "The event-word list was written by the author of the seed headlines, after a first test result (62.5%) was seen, so this score is favourable to it.",
+    "Model confidence is the classifier's probability, not proven accuracy on real news."
+  ]
+}

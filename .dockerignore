@@ -1,0 +1,15 @@
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+.env
+*.db
+backend/logs
+backend/tests
+backend/update_backups
+backend/saved_models_backup_v1
+backend/datasets/raw
+backend/datasets/generated
+backend/datasets/processed/online_retail_ii_raw.csv
+backend/datasets/processed/product_week.csv.gz
+deploy

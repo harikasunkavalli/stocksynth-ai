@@ -1,0 +1,30 @@
+[
+  {
+    "started_at": "2026-11-26T09:19:38",
+    "source": "https://www.census.gov/econ_getzippedfile/?programCode=MRTS",
+    "previous_last_month": "2026-09-01",
+    "new_last_month": "2026-09-01",
+    "census_updated_on": "Tuesday, 17-Nov-26 09:01:25 EST",
+    "result": "no_change",
+    "message": "The downloaded data is not newer, so nothing was retrained.",
+    "finished_at": "2026-11-26T09:19:43"
+  },
+  {
+    "started_at": "2026-11-26T09:20:37",
+    "source": "https://www.census.gov/econ_getzippedfile/?programCode=MRTS",
+    "previous_last_month": "2026-09-01",
+    "new_last_month": "2026-09-01",
+    "census_updated_on": "Tuesday, 17-Nov-26 09:01:25 EST",
+    "backup": "C:\\Users\\DELL\\Desktop\\STOCHSYNTH-AI\\backend\\update_backups\\20261126-092037",
+    "old_test_mape": 0.02755498565955663,
+    "new_test_mape": 0.02755498565955663,
+    "new_test_period": [
+      "2023-10-01",
+      "2026-09-01"
+    ],
+    "check": "test error 2.76% beats the best simple baseline 3.17%",
+    "result": "updated",
+    "message": "Updated to data ending 2026-09-01: test error 2.76% beats the best simple baseline 3.17%.",
+    "finished_at": "2026-11-26T09:20:45"
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "trained_at": "2026-11-26T07:54:40",
+  "news_used_in_training": false,
+  "daily": {
+    "model": "XGBoost, global, direct multi-horizon",
+    "data": "Online Retail II daily units",
+    "baseline": "mean of last 4 same weekdays",
+    "best_iteration": 81,
+    "rows": {
+      "train": 67800,
+      "val": 5700,
+      "test": 2700
+    },
+    "test_period": [
+      "2011-09-14",
+      "2011-12-08"
+    ],
+    "target": "log",
+    "blend_weight": 0.5,
+    "validation_wape_by_choice": {
+      "log w=0.0": 0.4329377607540318,
+      "log w=0.25": 0.4179455508770031,
+      "log w=0.5": 0.41153079878346116,
+      "log w=0.75": 0.412079590655,
+      "log w=1.0": 0.4213055073151519,
+      "ratio w=0.0": 0.4329377607540318,
+      "ratio w=0.25": 0.4264486480250872,
+      "ratio w=0.5": 0.4308800267798152,
+      "ratio w=0.75": 0.4434173997525862,
+      "ratio w=1.0": 0.46394433364382986,
+      "tweedie w=0.0": 0.4329377607540318,
+      "tweedie w=0.25": 0.4203550155292021,
+      "tweedie w=0.5": 0.41840156955891333,
+      "tweedie w=0.75": 0.4243326794210552,
+      "tweedie w=1.0": 0.43918723848883157
+    },
+    "selection_note": "A first log-target version was scored on this test period (daily WAPE 0.395, 7-day 0.260, 30-day 0.163) before this selection was added, so the test result is not fully untouched.",
+    "bias_factor": 1.3886410233092104,
+    "interval_log": {
+      "7": [
+        -0.4083290032949871,
+        0.30173753874836423
+      ],
+      "30": [
+        -0.279447164470569,
+        0.2830058678805817
+      ]
+    },
+    "daily_interval_log": [
+      -0.9497465656588027,
+      0.6160770020889632
+    ],
+    "metrics": {
+      "7_day_total": {
+        "wape_model": 0.19314172030525636,
+        "wape_baseline": 0.2125478286296809,
+        "interval_target": 0.8,
+        "interval_test_coverage": 0.8666666666666667,
+        "test_totals": 90
+      },
+      "30_day_total": {
+        "wape_model": 0.12158263938296092,
+        "wape_baseline": 0.17119589145168654,
+        "interval_target": 0.8,
+        "interval_test_coverage": 0.9222222222222223,
+        "test_totals": 90
+      },
+      "daily": {
+        "wape_model": 0.3365847894741883,
+        "wape_baseline": 0.36206427958106946,
+        "mae_model": 768.741583309241,
+        "mae_baseline": 826.9353703703704
+      }
+    },
+    "importance": {
+      "dow4": 6722.90185546875,
+      "dow8": 4344.876953125,
+      "days_to_xmas": 2624.647216796875,
+      "dow": 649.38037109375,
+      "doy_cos": 511.7767028808594,
+      "ly_ratio": 392.7026672363281,
+      "doy_sin": 391.4862365722656,
+      "month": 388.07781982421875
+    },
+    "fresh_backtest": {
+      "evaluated_at": "2026-11-26T09:42:10",
+      "method": "frozen configuration, retrained only on earlier data, same season one year earlier",
+      "frozen": {
+        "target": "log",
+        "blend_weight": 0.5
+      },
+      "train_period": [
+        "2009-12-02",
+        "2010-05-21"
+      ],
+      "validation_period": [
+        "2010-06-21",
+        "2010-09-12"
+      ],
+      "test_period": [
+        "2010-09-15",
+        "2010-12-09"
+      ],
+      "rows": {
+        "train": 13200,
+        "val": 5700,
+        "test": 2700
+      },
+      "metrics": {
+        "daily": {
+          "wape_model": 0.4244091287080121,
+          "wape_baseline": 0.470822621587264
+        },
+        "7_day_total": {
+          "wape_model": 0.307861995802108,
+          "wape_baseline": 0.31706811892106945,
+          "test_totals": 90
+        },
+        "30_day_total": {
+          "wape_model": 0.23403805321362206,
+          "wape_baseline": 0.23800728709315958,
+          "test_totals": 90
+        }
+      },
+      "limits": [
+        "Online Retail II ends on 8 Dec 2011, so no later data exists for a newer holdout.",
+        "Only about 4 months of training history exist before this test period.",
+        "XGBoost settings were tuned earlier while 2010 was part of the training data."
+      ]
+    }
+  },
+  "monthly": {
+    "model": "XGBoost, global, direct multi-horizon",
+    "data": "US Census MRTS monthly sales (not adjusted)",
+    "baseline": "same month last year; and same month last year x latest yearly growth",
+    "best_iteration": 52,
+    "rows": {
+      "train": 13772,
+      "val": 1364,
+      "test": 1452
+    },
+    "test_period": [
+      "2023-10-01",
+      "2026-09-01"
+    ],
+    "last_observed": "2026-09-01",
+    "interval_log": {
+      "1": [
+        -0.04554623490528442,
+        0.1874304217388083
+      ],
+      "2": [
+        -0.056454854553940954,
+        0.17006915494342323
+      ],
+      "3": [
+        -0.05526673890523349,
+        0.19060726426059382
+      ],
+      "4": [
+        -0.05665616288832354,
+        0.19820416926294726
+      ]
+    },
+    "residual_sigma": {
+      "441": 0.04870469218241474,
+      "4423X": 0.03315381864188993,
+      "444": 0.043115817309552815,
+      "445": 0.014546935209440101,
+      "446": 0.03413298507193934,
+      "447": 0.052094582858634705,
+      "448": 0.033028117221279726,
+      "451": 0.030006918814647156,
+      "452": 0.02629442838865645,
+      "454": 0.026349739283101522,
+      "722": 0.021404453020482824
+    },
+    "metrics": {
+      "mape_model": 0.02755498565955663,
+      "mape_baseline_same_month_last_year": 0.04035867507459616,
+      "mape_baseline_with_growth": 0.031714104600593276,
+      "mape_by_horizon": {
+        "1": 0.02636852322965649,
+        "2": 0.026436934243907292,
+        "3": 0.026986812585756827,
+        "4": 0.030427672578905912
+      },
+      "interval_target": 0.8,
+      "interval_test_coverage": {
+        "1": 0.9256198347107438,
+        "2": 0.9559228650137741,
+        "3": 0.9641873278236914,
+        "4": 0.953168044077135
+      },
+      "mape_by_category": {
+        "Motor Vehicles & Parts": 0.03813782940779891,
+        "Furniture, Home & Electronics": 0.026896685649974626,
+        "Building & Garden": 0.03586272564847104,
+        "Food & Beverage": 0.013179369043364225,
+        "Health & Personal Care": 0.029201601586228455,
+        "Gasoline": 0.04705424294411989,
+        "Clothing & Accessories": 0.026946410345473387,
+        "Sporting Goods, Hobby & Books": 0.02621527774139878,
+        "General Merchandise": 0.019507863695535536,
+        "Online & Nonstore": 0.02238941281301242,
+        "Food Services": 0.017713423379745675
+      }
+    }
+  },
+  "monthly_retrained_at": "2026-11-26T09:20:45"
+}

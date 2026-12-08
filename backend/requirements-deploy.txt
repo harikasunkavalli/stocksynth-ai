@@ -1,0 +1,18 @@
+# Packages for running the website on a Linux server (Docker / Hugging Face Spaces).
+# Versions are pinned to the ones the models were trained and tested with: the saved scikit-learn
+# objects (news classifier, VAE encoder) must be loaded with the same scikit-learn version.
+# PyTorch is deliberately absent: the website samples the trained VAE with NumPy (app/models/vae_numpy.py),
+# so the server fits in 512 MB of memory. Training still needs requirements.txt.
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.9.0
+joblib==1.5.3
+xgboost-cpu==3.2.0
+vaderSentiment==3.3.2
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+sqlalchemy==2.1.9
+httpx==0.28.1
+python-dotenv==1.2.4

@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-11-26T07:49:38",
+  "audit": {
+    "raw_rows": 1067371,
+    "after_exact_dedup": 1033036,
+    "after_product_codes_only": 1027056,
+    "sales_rows": 1003214,
+    "return_rows": 17914,
+    "partial_last_day_removed": "2011-12-09",
+    "sales_rows_final": 1001603
+  },
+  "transactions_analyzed": 1001603,
+  "invoices": 39472,
+  "products": 4706,
+  "total_units": 11093836,
+  "total_revenue_gbp": 19444597.42,
+  "date_min": "2009-12-01",
+  "date_max": "2011-12-08",
+  "product_week_rows": 191530,
+  "daily_rows": 7380,
+  "census_rows": 4587,
+  "census_date_max": "2026-09-01",
+  "sales_rows_by_category": {
+    "Home Decor": 243730,
+    "Unknown": 203736,
+    "Kitchen & Dining": 197701,
+    "Stationery & Gift Wrap": 90293,
+    "Bags & Travel": 73455,
+    "Festive & Seasonal": 47495,
+    "Toys & Games": 45870,
+    "Lighting & Candles": 45794,
+    "Jewellery & Accessories": 34703,
+    "Garden & Outdoor": 18826
+  },
+  "categories_are_derived": true,
+  "inventory_is_estimated": true,
+  "unknown_category_rows": 203736,
+  "inventory_method": "ESTIMATED: trailing 4-week mean units x US Census inventory/sales ratio (general merchandise stores, same month) x weeks per month. Online Retail II contains no inventory quantities."
+}

@@ -1,0 +1,6 @@
+{
+  "state": "trained",
+  "updated_at": "2026-11-26T07:54:02",
+  "epochs": 60,
+  "best_epoch": 58
+}
